@@ -1,0 +1,7 @@
+interface:
+  display_name: "App Event Tracking"
+  short_description: "核对工程已实现功能，精简核心转化埋点，按十列模板交付单表 Excel"
+  icon_large: "./assets/preview.png"
+  default_prompt: "使用 $artifact-template-app-event-tracking 只读核查目标版本实际可达功能，设计精简的产品及商业化埋点。逐项列出订阅来源，枚举按中文定义 = 上报值书写，严格按固定十列输出单表.xlsx。"
+policy:
+  allow_implicit_invocation: true

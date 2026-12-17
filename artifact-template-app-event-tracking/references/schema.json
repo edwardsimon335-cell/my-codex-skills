@@ -1,0 +1,6 @@
+{
+  "sheet_count": 1,
+  "header_row": 1,
+  "headers": ["事件名", "平台", "版本号", "事件类型", "事件参数名", "adjust识别码", "自定义参数", "自定义参数的值", "adjust自定义参数（不用运营配置）", "上报逻辑"],
+  "vertical_merge_columns": ["G", "H", "I"]
+}
